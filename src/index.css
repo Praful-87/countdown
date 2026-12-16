@@ -1,1 +1,10 @@
-@import "tailwindcss"
+@font-face {
+  font-family: "chacha";
+  src: url(../src/fonts/DSEG7Classic-BoldItalic.ttf);
+}
+
+@import 'tailwindcss';
+
+body {
+  font-family: 'chacha';
+}
